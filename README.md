@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Visage — AI Facial Emotion Recognition System
 
 A real-time facial expression dashboard: your webcam feed streams into the
@@ -232,3 +233,6 @@ validated one. Facial expression recognition from a single webcam frame is
 an estimate, affected by lighting, camera angle, and the limits of the
 underlying model — and, as above, *Smiling* and *Laughing* reflect detected
 facial movement rather than a confirmed internal emotional state.
+=======
+# emotion-recognition-app
+>>>>>>> da00f7d7aad27465df781373d61b21d935b241f6
