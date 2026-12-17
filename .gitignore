@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+*.log
+instance/
+data/
+models/*.joblib
+models/*.report.json

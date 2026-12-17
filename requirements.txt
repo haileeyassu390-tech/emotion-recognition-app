@@ -1,0 +1,22 @@
+# Core web framework
+Flask==3.0.3
+
+# Webcam access & image processing
+opencv-python==4.10.0.84
+numpy==1.26.4
+mediapipe==0.10.30
+
+# Facial expression classification
+# NOTE: installing deepface pulls in TensorFlow automatically (a large
+# download, several hundred MB). On first analysis it also downloads a
+# small (~6MB) pretrained emotion-classification weights file from
+# GitHub into ~/.deepface/weights/ -- an internet connection is required
+# the first time the app analyzes a face.
+deepface==0.0.93
+tf-keras==2.17.0
+
+Pillow==10.4.0
+
+# Optional local FER2013 training and inference pipeline
+scikit-learn==1.5.2
+joblib==1.4.2
